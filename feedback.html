@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#4a281f"><title>Parent Feedback | Mukhayyam Banswara</title>
+<style>
+:root{--brown:#4a281f;--cream:#f7f1e8;--paper:#fffdf9;--gold:#b58a4b;--ink:#30231e;--muted:#786b62;--line:#e8ddd0}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,serif}
+.top{background:var(--brown);color:#f6e9d8;text-align:center;padding:10px;font:11px Arial;letter-spacing:2px}
+.wrap{width:min(720px,calc(100% - 28px));margin:30px auto 60px}.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 48px rgba(58,34,24,.10);overflow:hidden}
+.brand{background:var(--brown);color:#fff;padding:22px 20px;text-align:center;border-bottom:3px solid var(--gold)}.brand h1{font:700 25px Arial;margin:0}.brand p{font:11px Arial;letter-spacing:2px;color:#e7d6c3;margin:8px 0 0}
+.content{padding:clamp(20px,5vw,36px)}h2{color:var(--brown);font-size:28px;text-align:center;margin:0 0 8px}
+.intro{text-align:center;color:var(--muted);font:14px/1.7 Arial;max-width:560px;margin:0 auto 25px}
+label{display:block;font:700 12px Arial;color:var(--brown);margin:17px 0 7px}
+input,select,textarea{width:100%;border:1px solid #d9c9b8;border-radius:9px;padding:13px 14px;background:#fff;font:15px Arial;color:var(--ink);outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(181,138,75,.14)}
+input[readonly]{background:#f5eee4;color:#5c4639}textarea{min-height:125px;resize:vertical;line-height:1.55}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.rating{display:flex;justify-content:center;gap:9px;margin:9px 0 3px}
+.star{border:0;background:transparent;padding:4px;cursor:pointer;color:#c9c0b5;font-size:38px;line-height:1}.star.active{color:#c39137}
+.rating-caption{text-align:center;font:12px Arial;color:var(--muted);min-height:18px}
+.note{background:#f5eee4;border-left:3px solid var(--gold);padding:12px 14px;border-radius:7px;color:#66564b;font:12px/1.6 Arial;margin:18px 0}
+.consent{display:flex;gap:10px;align-items:flex-start;font:12px/1.5 Arial;color:var(--muted);margin:18px 0}.consent input{width:17px;height:17px;margin:1px 0;flex:0 0 auto}
+.submit{width:100%;border:0;border-radius:28px;background:var(--gold);color:#241710;padding:15px 22px;font:700 12px Arial;letter-spacing:1px;cursor:pointer}
+.submit:disabled{opacity:.6;cursor:wait}.status{display:none;padding:14px;border-radius:9px;margin-top:16px;font:13px/1.6 Arial}
+.status.success{display:block;background:#edf5ed;color:#24552b;border:1px solid #c9dfca}.status.error{display:block;background:#faeeee;color:#812c2c;border:1px solid #e8caca}
+.back{text-align:center;margin-top:18px;font:12px Arial;color:var(--brown2)}.back a{text-decoration:underline;text-underline-offset:3px}
+footer{text-align:center;color:var(--muted);font:11px Arial;padding:0 12px 28px}.hp{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+@media(max-width:560px){.row{grid-template-columns:1fr;gap:0}.brand h1{font-size:21px}h2{font-size:24px}.star{font-size:34px}}
+</style></head><body>
+<div class="top">MUKHAYYAM BANSWARA · PARENT FEEDBACK</div>
+<main class="wrap"><div class="card">
+<header class="brand"><h1>MUKHAYYAM BANSWARA</h1><p>PARENT FEEDBACK PORTAL</p></header>
+<div class="content">
+<h2>Your Feedback Matters</h2>
+<p class="intro">Your feedback helps us improve the learning experience, student development and overall functioning of Mukhayyam Banswara.</p>
+<form id="feedbackForm" method="post" enctype="application/x-www-form-urlencoded" action="https://script.google.com/macros/s/AKfycbw83-Bf2OOlRjcohu0HPnQZRQy6ElZOukUS2OP9q8CThMcnkMiMC85ch5KaUsXaCI7rJQ/exec" target="feedbackResponseFrame">
+<div class="row"><div><label for="student">STUDENT NAME *</label><input id="student" name="student" required maxlength="120" placeholder="Enter your child's name"></div>
+<div><label for="month">HIJRI MONTH *</label><input id="month" name="month" required maxlength="60" placeholder="e.g. Jamadal Ula 1448H"></div></div>
+<div class="row"><div><label for="parentName">PARENT / GUARDIAN NAME (OPTIONAL)</label><input id="parentName" name="parentName" maxlength="100" placeholder="Your name"></div>
+<div><label for="relationship">RELATIONSHIP (OPTIONAL)</label><select id="relationship" name="relationship"><option value="">Select relationship</option><option>Father</option><option>Mother</option><option>Guardian</option><option>Other</option></select></div></div>
+<label>HOW WOULD YOU RATE YOUR CHILD'S EXPERIENCE? *</label>
+<div class="rating" role="radiogroup" aria-label="Rating from one to five stars">
+<button type="button" class="star" data-rating="1" aria-label="1 star" aria-pressed="false">★</button><button type="button" class="star" data-rating="2" aria-label="2 stars" aria-pressed="false">★</button><button type="button" class="star" data-rating="3" aria-label="3 stars" aria-pressed="false">★</button><button type="button" class="star" data-rating="4" aria-label="4 stars" aria-pressed="false">★</button><button type="button" class="star" data-rating="5" aria-label="5 stars" aria-pressed="false">★</button></div>
+<div class="rating-caption" id="ratingCaption">Select a rating</div><input type="hidden" name="rating" id="ratingValue" required>
+<label for="category">WHAT IS YOUR FEEDBACK ABOUT? (OPTIONAL)</label>
+<select id="category" name="category"><option value="">Choose a topic</option><option>Hifz progress and learning</option><option>Teaching and communication</option><option>Discipline and student wellbeing</option><option>Activities and overall environment</option><option>General suggestion</option></select>
+<label for="remarks">COMMENTS OR SUGGESTIONS (OPTIONAL)</label>
+<textarea id="remarks" name="remarks" maxlength="2000" placeholder="Please share your experience, suggestions or anything you would like the management to know."></textarea>
+<div class="note">Your response will be shared only with authorised Mukhayyam Banswara management. Feedback is not published publicly. Please do not include sensitive personal or medical information.</div>
+<label class="consent"><input type="checkbox" id="consent" required><span>I understand that my feedback will be stored for internal review and improvement by Mukhayyam management.</span></label>
+<div class="hp" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+<input type="hidden" id="source" name="source" value="WEBSITE"><input type="hidden" name="nonce" id="nonce">
+<button class="submit" id="submitBtn" type="submit">SUBMIT FEEDBACK</button><div class="status" id="status" role="status" aria-live="polite"></div>
+</form>
+<iframe name="feedbackResponseFrame" id="feedbackResponseFrame" title="Feedback submission response" style="display:none"></iframe>
+<div class="back"><a href="index.html">← Back to Mukhayyam Banswara website</a></div>
+</div></div></main>
+<footer>© <span id="year"></span> Mukhayyam Banswara · Learning · Growth · Achievement</footer>
+<script>
+(function(){
+const API='https://script.google.com/macros/s/AKfycbw83-Bf2OOlRjcohu0HPnQZRQy6ElZOukUS2OP9q8CThMcnkMiMC85ch5KaUsXaCI7rJQ/exec';
+const params=new URLSearchParams(location.search), student=document.getElementById('student'), month=document.getElementById('month');
+if(params.get('student')){student.value=params.get('student');student.readOnly=true;}
+if(params.get('month')){month.value=params.get('month');month.readOnly=true;}
+document.getElementById('year').textContent=new Date().getFullYear();
+const stars=[...document.querySelectorAll('.star')], ratingValue=document.getElementById('ratingValue'), caption=document.getElementById('ratingCaption');
+const labels={1:'Needs improvement',2:'Fair',3:'Good',4:'Very good',5:'Excellent'};
+stars.forEach(btn=>btn.addEventListener('click',()=>{const n=Number(btn.dataset.rating);ratingValue.value=String(n);stars.forEach(s=>{const on=Number(s.dataset.rating)<=n;s.classList.toggle('active',on);s.setAttribute('aria-pressed',String(Number(s.dataset.rating)===n));});caption.textContent=n+' out of 5 · '+labels[n];}));
+const form=document.getElementById('feedbackForm'),status=document.getElementById('status'),submit=document.getElementById('submitBtn');let activeNonce='';
+window.addEventListener('message',event=>{const d=event.data||{};if(d.type!=='mukhayyam-feedback-result'||d.nonce!==activeNonce)return;submit.disabled=false;submit.textContent='SUBMIT FEEDBACK';status.className='status '+(d.ok?'success':'error');status.textContent=d.ok?'Thank you. Your feedback has been received by Mukhayyam Banswara.':(d.message||'We could not submit your feedback. Please try again.');if(d.ok){document.getElementById('remarks').value='';document.getElementById('parentName').value='';document.getElementById('relationship').value='';document.getElementById('category').value='';}});
+form.addEventListener('submit',e=>{if(!ratingValue.value){e.preventDefault();status.className='status error';status.textContent='Please select a star rating before submitting.';return;}if(!form.reportValidity()){e.preventDefault();return;}e.preventDefault();activeNonce=(crypto&&crypto.randomUUID)?crypto.randomUUID().replace(/-/g,''):(Date.now().toString(36)+Math.random().toString(36).slice(2));document.getElementById('nonce').value=activeNonce;document.getElementById('source').value=location.search?'PDF_LINK':'WEBSITE';submit.disabled=true;submit.textContent='SUBMITTING…';status.className='status';status.textContent='';form.action=API;form.submit();window.setTimeout(()=>{if(submit.disabled&&activeNonce){submit.disabled=false;submit.textContent='SUBMIT FEEDBACK';status.className='status error';status.textContent='We could not confirm the submission. Please check your connection before trying again.';}},20000);});
+})();
+</script></body></html>
